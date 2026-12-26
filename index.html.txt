@@ -1,0 +1,29 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="creator">
+  <title>Matrix, Linear Algebra, Probability and Statistics</title>
+</head>
+<body>
+
+  <h1>MATRIX<br>LINEAR ALGEBRA<br>PROBABILITY AND STATISTICS</h1>
+
+  <h2>MATRIX</h2>
+  <p>
+    A matrix is a rectangular array used to represent and work with linear transformations. Once ordered vector bases for two finite-dimensional vector spaces over the same field are fixed, every linear transformation between them is represented by a unique matrix, and every matrix of the corresponding size represents a unique linear transformation. The matrix, and its close relative the determinant, are extremely important concepts in linear algebra, and were first formulated by Sylvester (1851) and Cayley.
+  </p>
+
+  <h2>LINEAR ALGEBRA</h2>
+  <p>
+    Linear Algebra is the branch of mathematics that focuses on the study of vectors, vector spaces, matrices and linear transformations. It deals with linear equations, linear functions and their representations through matrices and determinants. It is used in quantum mechanics, computer graphics and optimization, and serves as a basic concept for machine learning and data science.
+  </p>
+
+  <h2>PROBABILITY AND STATISTICS</h2>
+  <p>
+    The systematic study of probability began with Gerolamo Cardano in the 1500s, who analyzed games of dice and first described what we now call the sample space. In 1654, a correspondence between Blaise Pascal and Pierre de Fermat over a gambling dispute laid the rigorous groundwork for combinatorics and expected value. Shortly after, Christiaan Huygens published the first probability textbook in 1657.
+  </p>
+
+</body>
+</html>
